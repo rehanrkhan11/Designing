@@ -1,7 +1,7 @@
 
   # Brand Identity Kit Design
 
-  This is a code bundle for Brand Identity Kit Design. The original project is available at https://www.figma.com/design/M69pt0jPZ0LXgCPOEkJLnk/Brand-Identity-Kit-Design.
+  This is a code bundle for Brand Identity Kit Design. The original project is available at https://www.figma.com/make/M69pt0jPZ0LXgCPOEkJLnk/Brand-Identity-Kit-Design?t=qlGLHkBzSjhz8TAN-20&fullscreen=1
 
   ## Running the code
 
